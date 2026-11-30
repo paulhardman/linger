@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Notification icon: ic_launcher_foreground cropped to the bars. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp"
+    android:height="24dp"
+    android:viewportWidth="72"
+    android:viewportHeight="72">
+  <group android:translateX="-18" android:translateY="-18">
+    <path android:fillColor="#FFFFFFFF" android:pathData="M35.086,47.953a1.195,1.195 0,0 1,1.195,1.195v9.703a1.195,1.195 0,0 1,-2.391,0v-9.703a1.195,1.195 0,0 1,1.195,-1.195z" />
+    <path android:fillColor="#FFFFFFFF" android:pathData="M39.727,42.891a1.195,1.195 0,0 1,1.195,1.195v19.828a1.195,1.195 0,0 1,-2.391,0v-19.828a1.195,1.195 0,0 1,1.195,-1.195z" />
+    <path android:fillColor="#FFFFFFFF" android:pathData="M44.508,36.844a1.195,1.195 0,0 1,1.195,1.195v31.922a1.195,1.195 0,0 1,-2.391,0v-31.922a1.195,1.195 0,0 1,1.195,-1.195z" />
+    <path android:fillColor="#FFFFFFFF" android:pathData="M49.289,41.906a1.195,1.195 0,0 1,1.195,1.195v21.797a1.195,1.195 0,0 1,-2.391,0v-21.797a1.195,1.195 0,0 1,1.195,-1.195z" />
+    <path android:fillColor="#FFFFFFFF" android:pathData="M54.070,33.891a1.195,1.195 0,0 1,1.195,1.195v37.828a1.195,1.195 0,0 1,-2.391,0v-37.828a1.195,1.195 0,0 1,1.195,-1.195z" />
+    <path android:fillColor="#FFFFFFFF" android:pathData="M58.711,39.938a1.195,1.195 0,0 1,1.195,1.195v25.734a1.195,1.195 0,0 1,-2.391,0v-25.734a1.195,1.195 0,0 1,1.195,-1.195z" />
+    <path android:fillColor="#FFFFFFFF" android:pathData="M63.492,45.000a1.195,1.195 0,0 1,1.195,1.195v15.750a1.195,1.195 0,0 1,-2.391,0v-15.750a1.195,1.195 0,0 1,1.195,-1.195z" />
+    <path android:fillColor="#FFFFFFFF" android:pathData="M68.273,38.953a1.195,1.195 0,0 1,1.195,1.195v27.844a1.195,1.195 0,0 1,-2.391,0v-27.844a1.195,1.195 0,0 1,1.195,-1.195z" />
+    <path android:fillColor="#FFFFFFFF" android:pathData="M72.984,46.969a1.125,1.125 0,0 1,1.125,1.125v11.812a1.125,1.125 0,0 1,-2.250,0v-11.812a1.125,1.125 0,0 1,1.125,-1.125z" />
+  </group>
+</vector>
