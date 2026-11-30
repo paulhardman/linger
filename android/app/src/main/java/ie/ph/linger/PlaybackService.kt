@@ -74,8 +74,19 @@ class PlaybackService : MediaSessionService() {
             if (controller.packageName == packageName) {
                 return MediaSession.ConnectionResult.AcceptedResultBuilder(session).build()
             }
-            val commands = MediaSession.ConnectionResult.DEFAULT_PLAYER_COMMANDS.buildUpon()
-                .removeAll(Player.COMMAND_SET_MEDIA_ITEM, Player.COMMAND_CHANGE_MEDIA_ITEMS)
+            // An allowlist, so they can't change the speed or pitch behind the slider's back.
+            val commands = Player.Commands.Builder()
+                .addAll(
+                    Player.COMMAND_PLAY_PAUSE,
+                    Player.COMMAND_SEEK_IN_CURRENT_MEDIA_ITEM,
+                    Player.COMMAND_SEEK_BACK,
+                    Player.COMMAND_SEEK_FORWARD,
+                    Player.COMMAND_GET_CURRENT_MEDIA_ITEM,
+                    Player.COMMAND_GET_TIMELINE,
+                    Player.COMMAND_GET_METADATA,
+                    Player.COMMAND_GET_AUDIO_ATTRIBUTES,
+                    Player.COMMAND_RELEASE,
+                )
                 .build()
             return MediaSession.ConnectionResult.AcceptedResultBuilder(session)
                 .setAvailablePlayerCommands(commands)

@@ -102,4 +102,3 @@ See [`SESSION_LOG.md`](SESSION_LOG.md) for the full step-by-step account.
 - `linger_play.py` is served by Waitress, a production WSGI server. `linger.py` still uses Flask's built-in server, which is fine for personal use on a home network.
 - A native iPhone app now lives in `ios/` and processes audio on the device with `AVAudioUnitTimePitch`.
 - A matching Android app lives in `android/` and processes audio on the device with Media3 Transformer and Sonic.
-- Ideas for later: an Android share target.
